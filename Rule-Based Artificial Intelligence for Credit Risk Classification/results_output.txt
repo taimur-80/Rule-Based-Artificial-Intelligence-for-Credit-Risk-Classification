@@ -1,0 +1,49 @@
+Credit Risk Rule-Based Models - Results Summary
+Dataset file: german_credit_sample.csv
+
+Manual Rule-Based Model Performance:
+  Accuracy: 0.5333
+  Precision (good): 0.9286
+  Recall (good): 0.3250
+  F1-score (good): 0.4815
+
+Data-driven Decision Tree Model Performance:
+  Accuracy: 0.9833
+  Precision (good): 0.9756
+  Recall (good): 1.0000
+  F1-score (good): 0.9877
+
+Manual model confusion matrix:
+[[13 27]
+ [ 1 19]]
+
+Data-driven model confusion matrix:
+[[40  0]
+ [ 1 19]]
+
+Extracted decision tree rules (text):
+|--- credit_history <= 0.50
+|   |--- class: bad
+|--- credit_history >  0.50
+|   |--- duration <= 15.50
+|   |   |--- credit_amount <= 8623.50
+|   |   |   |--- class: good
+|   |   |--- credit_amount >  8623.50
+|   |   |   |--- class: bad
+|   |--- duration >  15.50
+|   |   |--- duration <= 16.50
+|   |   |   |--- credit_amount <= 13823.00
+|   |   |   |   |--- class: good
+|   |   |   |--- credit_amount >  13823.00
+|   |   |   |   |--- class: bad
+|   |   |--- duration >  16.50
+|   |   |   |--- credit_amount <= 19530.00
+|   |   |   |   |--- class: good
+|   |   |   |--- credit_amount >  19530.00
+|   |   |   |   |--- class: good
+
+
+Notes:
+- Manual rules are deterministic heuristics designed for interpretability.
+- Decision tree depth limited to 4 to improve interpretability.
+- ChatGPT was used only for code formatting/comments and declared in the methodology section of the report.

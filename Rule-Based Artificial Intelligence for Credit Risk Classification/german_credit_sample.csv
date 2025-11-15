@@ -1,0 +1,201 @@
+age,credit_amount,duration,saving_accounts,checking_account,job,credit_history,purpose,risk
+55,5506,36,moderate,>200,2,bad,business,bad
+61,2689,50,moderate,>200,2,unknown,education,good
+30,11976,31,,0-200,3,critical,others,good
+26,8296,53,quite rich,no,2,critical,furniture,good
+27,4218,42,little,no,0,bad,business,bad
+29,2241,4,quite rich,no,1,critical,car,good
+23,1196,26,moderate,>200,2,unknown,education,good
+33,2479,37,rich,<0,3,critical,others,good
+18,15747,10,little,no,1,critical,car,bad
+34,13807,40,little,0-200,1,good,education,good
+19,9142,22,little,<0,1,good,business,good
+30,15035,31,moderate,>200,2,unknown,furniture,good
+25,19352,32,little,no,2,bad,business,bad
+63,17753,41,moderate,<0,1,good,car,good
+24,19692,56,quite rich,0-200,0,unknown,education,good
+43,6665,42,quite rich,>200,2,unknown,car,good
+68,12865,54,quite rich,no,3,bad,others,bad
+38,2767,34,little,<0,3,bad,others,bad
+55,19621,54,quite rich,0-200,0,critical,business,good
+36,1985,50,moderate,0-200,1,critical,others,good
+38,16284,11,quite rich,<0,3,unknown,education,bad
+29,6082,25,moderate,>200,2,bad,education,bad
+60,12688,20,little,0-200,2,critical,education,good
+46,5854,43,little,0-200,1,good,car,good
+47,16417,33,little,<0,3,good,furniture,good
+32,15810,15,little,>200,1,unknown,furniture,bad
+68,12066,18,moderate,<0,2,bad,education,bad
+22,5009,44,little,<0,0,critical,furniture,good
+41,17727,34,little,0-200,3,critical,car,good
+41,14359,12,quite rich,<0,0,bad,furniture,bad
+59,13737,44,little,0-200,1,critical,business,good
+67,11382,52,quite rich,>200,1,critical,business,good
+73,5668,34,moderate,<0,2,bad,education,bad
+48,16682,27,moderate,>200,2,critical,education,good
+50,8945,6,moderate,<0,0,unknown,car,bad
+40,17552,32,moderate,no,3,good,education,good
+31,15558,4,quite rich,<0,0,good,business,bad
+59,18195,43,moderate,0-200,2,unknown,education,good
+27,17936,16,rich,0-200,1,unknown,education,bad
+25,13010,21,little,<0,2,unknown,business,good
+40,13948,37,quite rich,>200,3,unknown,others,good
+19,16993,14,little,<0,3,critical,business,bad
+18,15892,32,moderate,no,0,bad,others,bad
+35,6216,45,little,<0,2,good,others,good
+26,15809,15,moderate,no,1,critical,others,bad
+42,17475,9,little,<0,2,critical,education,bad
+31,7837,21,,0-200,0,bad,education,bad
+69,17716,9,rich,0-200,2,bad,car,bad
+65,5831,46,quite rich,0-200,2,good,furniture,good
+60,9829,26,rich,<0,0,unknown,others,good
+26,2592,56,little,no,2,critical,business,good
+48,9987,18,little,>200,0,bad,others,bad
+25,2194,27,little,>200,2,unknown,education,good
+21,9167,57,moderate,no,0,bad,education,bad
+24,11406,21,rich,>200,1,unknown,furniture,good
+39,9083,14,,<0,2,bad,others,bad
+67,15575,12,quite rich,0-200,2,good,others,bad
+21,18339,52,quite rich,no,0,unknown,others,good
+22,17762,57,rich,no,3,unknown,furniture,good
+42,11184,23,moderate,0-200,0,bad,business,bad
+67,13078,16,little,>200,0,unknown,business,good
+61,6535,29,little,>200,3,critical,car,good
+30,2999,17,little,<0,0,unknown,furniture,good
+44,12487,20,quite rich,>200,0,bad,others,bad
+70,13475,8,little,<0,1,unknown,others,bad
+34,7899,28,little,>200,1,bad,car,bad
+63,13689,58,quite rich,0-200,0,unknown,car,good
+69,16741,31,little,0-200,3,bad,business,bad
+59,11156,54,,<0,1,unknown,education,good
+36,18718,8,little,<0,3,unknown,others,bad
+33,12492,7,moderate,>200,3,good,education,bad
+18,16048,16,little,>200,2,critical,car,bad
+22,4072,6,rich,0-200,1,unknown,business,good
+43,8837,16,little,0-200,2,good,business,good
+65,18075,36,moderate,>200,3,bad,furniture,bad
+52,18071,36,moderate,<0,0,critical,education,good
+41,14618,19,rich,0-200,3,bad,car,bad
+25,11421,40,little,>200,1,unknown,education,good
+44,7102,14,quite rich,>200,0,good,others,good
+43,6285,16,rich,>200,0,critical,furniture,good
+58,2788,22,little,>200,1,bad,education,bad
+40,13860,34,moderate,0-200,0,critical,others,good
+27,1190,9,little,<0,3,bad,car,bad
+21,6578,20,rich,<0,1,critical,others,good
+57,14154,35,moderate,>200,1,good,education,good
+41,2027,36,quite rich,no,0,unknown,others,good
+54,19716,47,moderate,no,2,unknown,furniture,good
+45,14589,48,moderate,<0,0,bad,business,bad
+55,5220,35,little,no,1,unknown,furniture,good
+37,5671,47,little,0-200,2,bad,others,bad
+56,19055,39,moderate,no,1,good,car,good
+26,4920,48,little,0-200,3,critical,education,good
+50,12034,28,moderate,no,2,critical,education,good
+52,8371,19,rich,<0,3,bad,business,bad
+28,4105,25,moderate,<0,0,critical,others,good
+41,15010,23,little,>200,3,unknown,car,good
+33,3952,17,little,no,3,critical,others,good
+65,10572,37,rich,>200,3,unknown,others,good
+41,16068,8,rich,>200,0,critical,others,bad
+43,12706,43,quite rich,0-200,1,unknown,others,good
+25,13354,7,rich,>200,0,unknown,education,bad
+69,15811,38,little,>200,0,bad,business,bad
+46,16368,38,little,0-200,2,unknown,education,good
+28,17027,46,little,no,3,critical,others,good
+64,12173,18,little,0-200,0,good,others,good
+50,12488,22,little,>200,3,unknown,business,good
+42,3502,42,moderate,0-200,3,critical,car,good
+41,7625,42,moderate,no,3,critical,education,good
+73,6545,52,quite rich,no,0,good,business,good
+19,2080,21,little,<0,0,unknown,furniture,good
+67,11801,9,quite rich,>200,0,good,car,bad
+31,15311,42,little,<0,2,critical,furniture,good
+21,19370,31,moderate,0-200,2,unknown,business,good
+18,8000,57,little,no,3,unknown,car,good
+74,4972,12,little,>200,0,good,others,good
+31,18880,44,little,<0,3,bad,business,bad
+24,5323,9,quite rich,no,0,unknown,others,good
+70,9115,9,moderate,<0,2,critical,business,bad
+39,3615,11,moderate,0-200,2,critical,car,good
+24,6080,18,little,<0,2,critical,car,good
+20,5478,41,moderate,no,0,unknown,car,good
+30,9498,45,,>200,1,unknown,others,good
+45,10319,18,quite rich,>200,2,unknown,car,good
+39,17508,37,moderate,<0,3,good,car,good
+29,12017,31,,<0,0,critical,business,good
+25,11157,55,rich,<0,2,good,business,good
+31,19103,17,moderate,>200,2,good,education,bad
+26,13484,34,little,0-200,3,unknown,furniture,good
+29,8253,47,little,0-200,1,good,education,good
+30,5928,50,little,<0,2,critical,others,good
+61,1101,13,moderate,<0,3,critical,education,good
+38,5135,7,little,<0,1,critical,others,good
+48,18975,7,,0-200,0,bad,business,bad
+54,11078,7,little,>200,2,critical,car,bad
+57,4564,58,,<0,1,good,business,good
+25,8520,37,quite rich,0-200,2,critical,business,good
+63,9234,39,quite rich,0-200,0,bad,business,bad
+22,15707,20,moderate,<0,2,unknown,furniture,good
+66,1588,32,quite rich,no,0,unknown,business,good
+36,18058,41,moderate,>200,2,good,education,good
+50,19542,4,little,<0,1,unknown,car,bad
+31,14455,41,little,>200,0,good,business,good
+28,19162,33,moderate,no,1,good,others,good
+41,13895,22,quite rich,no,0,unknown,car,good
+35,1700,18,moderate,>200,3,unknown,car,good
+25,17201,43,moderate,>200,0,critical,others,good
+42,3002,10,little,0-200,2,critical,furniture,good
+28,19713,32,little,>200,2,unknown,others,good
+46,16266,56,quite rich,no,2,bad,education,bad
+38,8302,14,little,<0,0,good,others,good
+50,12254,36,,0-200,2,unknown,others,good
+30,8019,50,little,no,2,bad,car,bad
+19,3453,33,little,>200,1,good,others,good
+48,19690,22,moderate,no,1,good,business,bad
+59,15592,40,quite rich,<0,1,unknown,car,good
+42,14528,33,moderate,0-200,0,unknown,car,good
+36,5446,43,little,0-200,2,bad,car,bad
+69,13150,32,little,>200,0,critical,car,good
+51,16989,58,moderate,<0,1,good,furniture,good
+20,5778,33,quite rich,<0,2,critical,business,good
+62,8621,59,quite rich,<0,2,critical,furniture,good
+46,4933,43,little,0-200,3,good,education,good
+57,13558,30,little,no,1,bad,furniture,bad
+52,10833,31,moderate,>200,1,good,car,good
+28,11928,46,quite rich,>200,2,bad,business,bad
+72,13409,16,little,<0,2,critical,furniture,good
+50,16162,21,quite rich,no,3,bad,furniture,bad
+59,19727,11,quite rich,<0,2,unknown,business,bad
+36,6972,31,moderate,no,3,critical,furniture,good
+40,7184,11,rich,0-200,0,good,business,good
+24,14454,23,moderate,no,1,unknown,education,good
+20,2263,55,little,>200,1,critical,furniture,good
+25,7041,36,moderate,0-200,3,unknown,business,good
+57,14237,16,rich,>200,2,good,car,bad
+66,7384,42,quite rich,>200,3,bad,business,bad
+72,5638,55,moderate,<0,3,unknown,business,good
+33,4821,36,quite rich,<0,0,bad,car,bad
+23,7578,34,moderate,>200,1,unknown,furniture,good
+35,3047,26,little,0-200,1,good,car,good
+60,2082,9,moderate,0-200,1,unknown,furniture,good
+38,8028,31,quite rich,>200,2,unknown,others,good
+72,15053,35,little,no,0,critical,business,good
+66,3059,45,rich,no,3,bad,others,bad
+40,5390,26,little,>200,2,unknown,others,good
+55,7561,16,quite rich,no,1,bad,education,bad
+31,18478,56,little,no,0,bad,car,bad
+67,12659,49,quite rich,0-200,0,unknown,car,good
+68,6608,26,moderate,0-200,0,critical,car,good
+51,4121,42,quite rich,0-200,0,good,business,good
+71,14049,22,little,0-200,2,critical,car,good
+38,18687,33,little,no,0,bad,education,bad
+28,3066,33,quite rich,>200,2,critical,business,good
+50,10836,22,little,>200,2,good,education,good
+73,4226,56,quite rich,0-200,0,unknown,education,good
+74,19032,35,quite rich,0-200,1,good,business,good
+43,4939,53,little,>200,3,critical,furniture,good
+39,19135,38,little,>200,3,bad,furniture,bad
+57,12695,23,little,no,1,critical,furniture,good
+50,12467,33,little,<0,3,unknown,others,good
+37,879,49,little,>200,2,bad,furniture,bad
